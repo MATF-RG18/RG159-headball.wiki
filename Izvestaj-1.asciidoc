@@ -1,3 +1,4 @@
+https://github.com/MATF-RG18/RG159-headball/blob/master/izvestaj1.png
 Prvo je odradjeno postavljanje scene, kamere, jednostavno iscrtavanje igraca i njihovo pomeranje, kao i iscrtavanje terena.
 
 Sledece u planu je iscrtavanje lopte i njeno ponasanje, kao i logika same igre.
