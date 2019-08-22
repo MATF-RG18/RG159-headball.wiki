@@ -1,5 +1,5 @@
-https://github.com/MATF-RG18/RG159-headball/blob/master/izvestaj1.png
-(iz nekog razloga mi ne radi dodavanje slike)
+Slika izvestaja (iz nekog razloga mi ne radi dodavanje slike):
+https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/izvestaj1.png
 
 Prvo je odradjeno postavljanje scene, kamere, jednostavno iscrtavanje igraca i njihovo pomeranje, kao i iscrtavanje terena.
 
