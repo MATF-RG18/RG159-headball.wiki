@@ -1,1 +1,10 @@
-bla
+Slike izvestaja (moram linkove jer mi se iz nekog razloga ne dodaju slike na wiki stranu):
+    https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj2_a.png
+    https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj2_b.png
+    https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj2_c.png
+
+Dodata osnovna logika igre, 3 stanja, pocetno, igranje i kraj. Za pocetno i kraj ispis na ekranu.
+Dodat fajl u kojem se cuvaju sve globalne pomocne promenjive i konstante.
+Dodata lopta i njeno osnovno kretanje.
+
+Sledece u planu celokupna logika lopte, kolizija sa igracima, golovima, terenom itd.
