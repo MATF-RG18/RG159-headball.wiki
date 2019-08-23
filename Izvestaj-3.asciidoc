@@ -1,0 +1,8 @@
+https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj3_a.png
+https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj3_b.png
+
+Odradjeno ponasanje lopte, odskakanje od teren, ivice terena, kolizija sa igracima.
+U logiku igre zajedno sa ponasanjem lopte ubacen postignut gol, ispis na ekranu da je postignut.
+Dodat skok igraca.
+
+Sledece u planu: ulepsavanje izgleda objekata, okoline, mozda dodavanje publike i prilagodjavanje fizike da igra bude zanimljivija(brzina lopte, igraca itd...)
