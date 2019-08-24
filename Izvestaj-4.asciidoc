@@ -1,0 +1,12 @@
+https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj4.png
+
+Dodate instrukcije za igru na ekranu.
+Dodata publika, koja se "raduje" kad se postigne gol.
+Malo menjano osvteljenje i boje.
+Malo promenjen izgled gola.
+Sama fizika igre prilagodjena da bude zanimljivija igra.
+
+Sledece u planu:
+    -malo vise publike i mozda tribine
+    -da lopta izgleda kao prava fudbalska lopta
+    -sredjivanje i dokumentovanje koda
