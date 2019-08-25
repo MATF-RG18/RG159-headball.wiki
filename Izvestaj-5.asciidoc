@@ -1,0 +1,5 @@
+https://github.com/MATF-RG18/RG159-headball/blob/master/Slike%20izvestaja/Izvestaj5_a.png
+
+Dodata jos 2 reda publike i njihovo radovanje, malo sredjivan kod.
+
+Sledece u planu: Potpuno sredjivanje i dokumentovanje koda.
